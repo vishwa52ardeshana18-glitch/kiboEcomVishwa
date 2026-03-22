@@ -1,0 +1,43 @@
+{
+  "name": "demowebshop-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test tests/e2e-purchase.spec.js",
+    "test:parameterized": "playwright test tests/parameterized-e2e.spec.js",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "install:browsers": "playwright install",
+    "install:chromium": "playwright install chromium",
+    "install:all": "playwright install --with-deps"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "e2e",
+    "testing",
+    "page-object-model",
+    "qa"
+  ],
+  "author": "QA Automation Assessment",
+  "license": "MIT",
+  "description": "E2E Playwright automation framework for Demo Webshop with Page Object Model, Dynamic Locators, and Data-Driven Testing",
+  "dependencies": {
+    "@playwright/test": "^1.58.2",
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "pdf-parse": "^2.4.5",
+    "pdf2pic": "^3.2.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

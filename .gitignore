@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Test Reports
+reports/
+test-results/
+playwright-report/
+trace.zip
+
+# Screenshots & Videos
+*.png
+*.jpg
+*.mp4
+*.webm
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF & OCR (development artifacts)
+pdf_images/
+*.pdf
+*.traineddata
+extracted_text.txt
+
+# Debug scripts
+debug_*.js
+ocr_*.js
+extractPdf.js
+
+# Temp files
+nul
+tmp/
+temp/
